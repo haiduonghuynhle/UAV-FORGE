@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: "If you use FORGE in your research, please cite the paper below."
+title: "FORGE: wrong-reference integrity testing for UAV visual position fixes"
+type: software
+authors:
+  - family-names: Huynh-Le
+    given-names: Hai-Duong
+    affiliation: "University of Science, Vietnam National University, Ho Chi Minh City"
+  - family-names: Nguyen
+    given-names: Trieu-Khoang
+    affiliation: "University of Science, Vietnam National University, Ho Chi Minh City"
+  - family-names: Le
+    given-names: Trung-Hoang
+    affiliation: "University of Science, Vietnam National University, Ho Chi Minh City"
+  - family-names: Pham
+    given-names: Duc-Thinh
+    affiliation: "VinUniversity"
+repository-code: "https://github.com/haiduonghuynhle/UAV-FORGE"
+abstract: >-
+  FORGE replaces the map tile that a UAV visual positioning pipeline
+  retrieved with a shortlist tile that shares no ground with the estimated camera
+  footprint, keeps every other stage unchanged, and counts the fixes the
+  pipeline still publishes. The repository holds the gated pipeline, the
+  injection harness, the pre-registered campaigns with their dated
+  amendments, and the pre-registered analysis code.
+keywords:
+  - UAV visual localization
+  - GNSS-denied navigation
+  - cross-view geo-localization
+  - visual place recognition
+  - navigation integrity monitoring
+  - fault injection
+preferred-citation:
+  type: conference-paper
+  title: "Wrong-Reference Integrity Testing for UAV Visual Position Fixes in GNSS-Denied Flight"
+  authors:
+    - family-names: Huynh-Le
+      given-names: Hai-Duong
+    - family-names: Nguyen
+      given-names: Trieu-Khoang
+    - family-names: Le
+      given-names: Trung-Hoang
+    - family-names: Pham
+      given-names: Duc-Thinh
+  collection-title: "Aviation Innovation Conference for Asia Pacific (AICAP 2027)"
+  conference:
+    name: "Aviation Innovation Conference for Asia Pacific (AICAP 2027)"
+    city: Singapore
+    country: SG
+    date-start: 2027-01-27
+    date-end: 2027-01-29
+  year: 2027
